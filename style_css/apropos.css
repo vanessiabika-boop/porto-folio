@@ -1,0 +1,251 @@
+main.apropos-grille {
+  max-width: 1200px;
+  width: 94%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.4rem;
+  align-items: stretch;
+}
+
+.bloc-bio,
+.bloc-parcours {
+  background-color: #121212;
+  border: 1px solid #242424;
+  border-radius: 30px;
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.entete-bloc {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--gris-texte);
+}
+
+.badge-orange {
+  background-color: rgba(217, 107, 39, 0.15);
+  color: var(--orange-accent);
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.bloc-bio h1 {
+  font-size: 2.2rem;
+  color: var(--blanc-pur);
+}
+
+.texte-bio {
+  color: var(--gris-texte);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.texte-bio strong {
+  color: var(--blanc-pur);
+}
+
+.carte-devise {
+  background-color: #181818;
+  border-left: 4px solid var(--orange-accent);
+  border-radius: 0 22px 22px 0;
+  padding: 1.2rem 1.4rem;
+}
+
+.carte-devise small {
+  color: var(--orange-accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.carte-devise p {
+  font-style: italic;
+  color: var(--blanc-pur);
+  font-size: 0.95rem;
+}
+
+.bloc-aspirations {
+  background-color: #181818;
+  border-radius: 22px;
+  padding: 1.2rem 1.4rem;
+  margin-top: auto;
+}
+
+.bloc-aspirations h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--blanc-pur);
+}
+
+.bloc-aspirations p {
+  color: var(--gris-texte);
+  font-size: 0.92rem;
+}
+
+.bloc-parcours {
+  background: linear-gradient(180deg, #121212 0%, #3a1808 55%, #b85014 100%);
+}
+
+.bloc-parcours h2 {
+  color: var(--blanc-pur);
+  font-size: 1.15rem;
+}
+
+.switch-deco {
+  background-color: #222222;
+  padding: 0.25rem 0.7rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  color: var(--blanc-pur);
+}
+
+.switch-deco b {
+  background-color: var(--blanc-pur);
+  color: var(--noir-fond);
+  padding: 0.1rem 0.45rem;
+  border-radius: 50px;
+}
+
+.duo-cartes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.carte-blanche,
+.carte-noire {
+  border-radius: 22px;
+  padding: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.carte-blanche:hover,
+.carte-noire:hover {
+  transform: translateY(-4px);
+}
+
+.carte-blanche {
+  background-color: var(--blanc-pur);
+  color: var(--noir-fond);
+}
+
+.carte-noire {
+  background-color: #0e0e0e;
+  color: var(--blanc-pur);
+}
+
+.carte-blanche strong,
+.carte-noire strong {
+  font-size: 1.3rem;
+  margin-top: 0.3rem;
+}
+
+.txt-orange {
+  color: var(--orange-accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.regle {
+  height: 14px;
+  background-image: repeating-linear-gradient(to right, currentColor 0, currentColor 1px, transparent 1px, transparent 5px);
+  opacity: 0.35;
+}
+
+.grille-diplomes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.carte-diplome {
+  background-color: rgba(20, 12, 8, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.carte-diplome:hover {
+  transform: translateY(-3px);
+}
+
+.diplome-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.diplome-top small {
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 600;
+}
+
+.tag-orange,
+.tag-gris {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 50px;
+}
+
+.tag-orange {
+  background-color: var(--orange-accent);
+  color: var(--blanc-pur);
+}
+
+.tag-gris {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: var(--blanc-pur);
+}
+
+.carte-diplome strong {
+  font-size: 1.25rem;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.carte-diplome p {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.btn-pilule-blanc {
+  display: block;
+  text-align: center;
+  background-color: var(--blanc-pur);
+  color: var(--noir-fond);
+  padding: 0.85rem 1.2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: auto;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-pilule-blanc:hover {
+  background-color: var(--noir-fond);
+  color: var(--blanc-pur);
+  transform: scale(1.03);
+}
+
+@media (max-width: 900px) {
+  main.apropos-grille {
+    grid-template-columns: 1fr;
+  }
+
+  .bloc-bio h1 {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - BIKA Vanessia Derssia | Portfolio</title>
+  <link rel="stylesheet" href="../style_css/general.css">
+  <link rel="stylesheet" href="../style_css/contact.css">
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo">Vanessia.Dev</a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+    <label for="menu-toggle" class="menu-bouton" aria-label="Menu">☰</label>
+
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html" class="actif">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <main class="contact-grille">
+
+    <!-- COLONNE GAUCHE : COORDONNÉES DIRECTES -->
+    <section class="bloc-infos-contact">
+      <div class="entete-bloc">
+        <span class="badge-orange">Restons en contact</span>
+        <span>Disponible</span>
+      </div>
+
+      <h1>Me Contacter</h1>
+      <p class="texte-intro">
+        Une question sur mon parcours, une proposition de stage ou envie de collaborer sur un projet web ou réseau ? N'hésitez pas à m'écrire !
+      </p>
+
+      <div class="liste-coordonnees">
+        <!-- Carte E-mail -->
+        <a href="mailto:vanessiabika@gmail.com" class="carte-coord blanche">
+          <span class="icone-cercle">✉️</span>
+          <div>
+            <small>E-mail professionnel</small>
+            <strong>vanessiabika@gmail.com</strong>
+          </div>
+        </a>
+
+        <!-- Carte GitHub -->
+        <a href="https://github.com" target="_blank" class="carte-coord noire">
+          <span class="icone-cercle">💻</span>
+          <div>
+            <small>Profil GitHub</small>
+            <strong>://github.com</strong>
+          </div>
+        </a>
+
+        <!-- Carte Localisation -->
+        <div class="carte-coord sombre">
+          <span class="icone-cercle">📍</span>
+          <div>
+            <small>Localisation</small>
+            <strong>Pointe-Noire, République du Congo</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLONNE DROITE : FORMULAIRE VISUEL STATIQUE (SANS PHP/POST) -->
+    <section class="bloc-formulaire">
+      <div class="entete-bloc">
+        <h2>Envoyer un message</h2>
+        <span class="switch-deco"><b>Form</b> / Statique</span>
+      </div>
+
+      <form class="form-statique" action="#">
+        <div class="champ-groupe">
+          <label for="nom">Votre nom complet</label>
+          <input type="text" id="nom" placeholder="Ex : Jean Dupont" required>
+        </div>
+
+        <div class="champ-groupe">
+          <label for="email">Votre adresse e-mail</label>
+          <input type="email" id="email" placeholder="Ex : jean.dupont@email.com" required>
+        </div>
+
+        <div class="champ-groupe">
+          <label for="sujet">Sujet du message</label>
+          <input type="text" id="sujet" placeholder="Ex : Collaboration / Projet Restaurant" required>
+        </div>
+
+        <div class="champ-groupe">
+          <label for="message">Votre message</label>
+          <textarea id="message" rows="4" placeholder="Écrivez votre message ici..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-envoyer">Envoyer le message →</button>
+      </form>
+    </section>
+
+  </main>
+
+    <footer>
+    <p>&copy; 2026 - BIKA Vanessia Derssia. Tous droits réservés.</p>
+    <p>
+      <a href="https://github.com" target="_blank">Mon GitHub</a> | 
+      <a href="mailto:vanessiabika@gmail.com">vanessiabika@gmail.com</a>
+    </p>
+  </footer>
+</body>
+</html>
